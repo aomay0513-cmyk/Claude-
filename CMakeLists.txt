@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.18.1)
+project(claude_native CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+add_library(claude SHARED native-lib.cpp)
+target_compile_options(claude PRIVATE -O3)
